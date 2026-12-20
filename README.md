@@ -32,38 +32,47 @@ quote: "Not talented . Just good at not giving up !"
   <tr>
     <td align="left" valign="middle" width="25%"><strong>💻 Frontend</strong></td>
     <td align="left" valign="middle" width="75%">
-      <img src="https://skillicons.dev/icons?i=html,css,javascript,bootstrap,jquery,tailwind,react" alt="Frontend Skills Icon"/>
+      <img src="https://skillicons.dev/icons?i=html,css,javascript,tailwind,bootstrap,react" alt="Frontend Skills"/>
     </td>
   </tr>
 
   <tr>
     <td align="left" valign="middle"><strong>⚙️ Backend & APIs</strong></td>
     <td align="left" valign="middle">
-      <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend and API"/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend and APIs"/>
     </td>
   </tr>
 
   <tr>
-    <td align="left" valign="middle" width="25%"><strong>📊 DataBase Management System</strong></td>
-    <td align="left" valign="middle" width="75%">
-      <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="Database Skills Icon"/>
+    <td align="left" valign="middle"><strong>🗄️ Databases</strong></td>
+    <td align="left" valign="middle">
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="Database Management"/>
     </td>
   </tr>
 
   <tr>
     <td align="left" valign="middle"><strong>🚀 Programming Languages</strong></td>
     <td align="left" valign="middle">
-      <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js" alt="Programming Languages"/>
+      <img src="https://skillicons.dev/icons?i=cpp,java,python,javascript" alt="Programming Languages"/>
     </td>
   </tr>
 
   <tr>
-    <td align="left" valign="middle"><strong>🧰 Tools & Platforms</strong></td>
+    <td align="left" valign="middle"><strong>☁️ Cloud & Deployment</strong></td>
     <td align="left" valign="middle">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Tools & Platforms"/>
+      <img src="https://skillicons.dev/icons?i=aws,docker,vercel,supabase" alt="Cloud and Deployment"/>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="left" valign="middle"><strong>🧰 Developer Tools</strong></td>
+    <td align="left" valign="middle">
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Developer Tools"/>
+      <br/>
     </td>
   </tr>
 </table>
+
 
 
 ---
